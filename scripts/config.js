@@ -1,0 +1,2 @@
+const listeMots = ["Cachalot","Pétunia","Serviette","Paradis","Soleil","Sirop","Glace"]
+const listePhrases = ["Pas de panique !", "La vie, l’univers et le reste", "Merci pour le poisson", "Vive Javacscript", "l'amour est le seul vainqueur","difficile parfois de coder"]
